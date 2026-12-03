@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Muqadas Latif</h1>
 
-<h3 align="center">Aspiring DevOps & Cloud Engineer | Data Science Background | Pakistan 🇵🇰</h3>
+<h3 align="center">Cloud Computing Intern | Data Scientist | Pakistan 🇵🇰</h3>
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=MuqadasLatif&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views">
@@ -8,12 +8,21 @@
 
 ## 🚀 About Me
 
-I am building my career in DevOps and cloud computing, with an academic research background in educational technology (IEEE LOM, metadata and personalized learning).
+I am an IT professional with a BS in Information Technology and an MS in Data Science. I am currently a Cloud Computing Intern at CNS Engineering, building my skills in cloud and DevOps. My research background is in educational technology (IEEE LOM, metadata and personalized learning).
 
 - ☁️ Cloud: AWS (EC2, Lambda, API Gateway)
 - 🔄 CI/CD: Jenkins, GitHub Actions
 - 🐳 Containers: Docker
 - ☸️ Orchestration: Kubernetes
+- 🐧 Operating Systems: Linux, Windows
+- 🌿 Version Control: Git, GitHub
+- 🌐 Web Servers: IIS, Nginx
+
+---
+
+## 💼 Experience
+
+**Cloud Computing Intern**, CNS Engineering (July 2026 - Present)
 
 ---
 
@@ -50,12 +59,14 @@ I am building my career in DevOps and cloud computing, with an academic research
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
+**Also:** Web Application Design, Task Management
+
 ---
 
 ## 🎓 Education
 
-- **MS Data Science**, PUCIT (2023–2025)
-- **BS Information Technology**, PUGC (2019–2023)
+- **MS Data Science**, Punjab University College of Information Technology, Lahore (2023–2025)
+- **BS Information Technology**, Punjab University Gujranwala Campus (2019–2023)
 
 ## 📚 IBM Course Certificates
 
