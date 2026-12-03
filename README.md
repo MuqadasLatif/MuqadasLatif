@@ -72,3 +72,4 @@ I am building my career in DevOps and cloud computing, with an academic research
 ## 🤝 Connect With Me
 
 <a href="https://linkedin.com/in/muqadas-latif-data-scientist"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<a href="https://github.com/MuqadasLatif"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
